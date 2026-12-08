@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ciyc8yl82rrl6"]
+
+[ext_resource type="Texture2D" uid="uid://cspfvvniwooh0" path="res://Assets/Textures/Jar.png" id="1_jut2s"]
+
+[node name="Jar" type="Node2D" unique_id=1865307229]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1950743634]
+texture_filter = 1
+texture = ExtResource("1_jut2s")
+offset = Vector2(15, 16)

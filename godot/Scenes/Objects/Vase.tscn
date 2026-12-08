@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cxqokn67k4anx"]
+
+[ext_resource type="Texture2D" uid="uid://bsu55qgrkwhpp" path="res://Assets/Textures/Vase.png" id="1_76vun"]
+
+[node name="Vase" type="Node2D" unique_id=1652226007]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1133982262]
+texture_filter = 1
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_76vun")
+offset = Vector2(30, 31)

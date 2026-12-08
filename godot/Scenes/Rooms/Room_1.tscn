@@ -4,6 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://cwhxrrh3b7srx" path="res://Assets/Textures/Tile_Wood_Plank_Floor.png" id="1_on6x3"]
 [ext_resource type="PackedScene" uid="uid://d2cewounu4e0j" path="res://Scenes/Characters/The_Vamp.tscn" id="2_on6x3"]
 [ext_resource type="PackedScene" uid="uid://cthp7cheby668" path="res://Scenes/Objects/Banner.tscn" id="3_6hp74"]
+[ext_resource type="PackedScene" uid="uid://c4dko2if2gj6j" path="res://Scenes/Objects/Table_Round.tscn" id="5_6hp74"]
+[ext_resource type="PackedScene" uid="uid://c7ntfh3rl6egv" path="res://Scenes/Objects/Table_Square.tscn" id="6_h0ljv"]
+[ext_resource type="PackedScene" uid="uid://cxqokn67k4anx" path="res://Scenes/Objects/Vase.tscn" id="7_y7k8q"]
+[ext_resource type="PackedScene" uid="uid://ciyc8yl82rrl6" path="res://Scenes/Objects/Jar.tscn" id="8_3tf7i"]
 
 [node name="Room 1" type="Node2D" unique_id=638161071]
 
@@ -14,7 +18,7 @@ texture = ExtResource("1_on6x3")
 offset = Vector2(8, 8)
 
 [node name="Wooden_Crate" parent="." unique_id=767871839 instance=ExtResource("1_i140u")]
-position = Vector2(681, 353)
+position = Vector2(460, 270)
 
 [node name="Wooden_Crate2" parent="." unique_id=1383296501 instance=ExtResource("1_i140u")]
 position = Vector2(562, 103)
@@ -27,3 +31,24 @@ position = Vector2(111, 383)
 
 [node name="Banner" parent="." unique_id=506534328 instance=ExtResource("3_6hp74")]
 position = Vector2(291, 52)
+
+[node name="TableRound" parent="." unique_id=152342000 instance=ExtResource("5_6hp74")]
+position = Vector2(296, 252)
+
+[node name="TableSquare" parent="." unique_id=2025888167 instance=ExtResource("6_h0ljv")]
+position = Vector2(115, 223)
+
+[node name="Vase" parent="." unique_id=1652226007 instance=ExtResource("7_y7k8q")]
+position = Vector2(394, 406)
+
+[node name="Jar" parent="." unique_id=1865307229 instance=ExtResource("8_3tf7i")]
+position = Vector2(336, 304)
+
+[node name="Jar2" parent="." unique_id=1102654673 instance=ExtResource("8_3tf7i")]
+position = Vector2(196, 209)
+
+[node name="Jar3" parent="." unique_id=1247694379 instance=ExtResource("8_3tf7i")]
+position = Vector2(172, 219)
+
+[node name="Jar4" parent="." unique_id=5448689 instance=ExtResource("8_3tf7i")]
+position = Vector2(204, 225)

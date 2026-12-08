@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c7ntfh3rl6egv"]
+
+[ext_resource type="Texture2D" uid="uid://bncq5powrjmry" path="res://Assets/Textures/Square_Table.png" id="1_fsbrp"]
+
+[node name="TableSquare" type="Node2D" unique_id=2025888167]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=885201132]
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("1_fsbrp")
+offset = Vector2(32, 30)
